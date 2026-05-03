@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://ceucoo481da7b"]
+
+[ext_resource type="Script" path="res://scene/Interactibles/Door/door.gd" id="1_7rmha"]
+
+[node name="Door" type="Node2D"]
+script = ExtResource("1_7rmha")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]

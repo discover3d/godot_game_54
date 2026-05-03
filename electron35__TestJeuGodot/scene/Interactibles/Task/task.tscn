@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://6ybt2u43it4y"]
+
+[ext_resource type="Script" path="res://scene/Interactibles/Task/Task.gd" id="1_dlk2m"]
+
+[node name="Task" type="Node2D"]
+script = ExtResource("1_dlk2m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
